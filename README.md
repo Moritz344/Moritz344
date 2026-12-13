@@ -6,7 +6,7 @@
 
 <pre align="left">I'm a 18 year old who enjoys programming in his free time. I love Linux and neovim.<br>Right now, I mainly code in JavaScript/Typescript. I’ve also gained some shell experience <br>through the OverTheWire Bandit challenges, which I found really fun and highly recommend.<br>In addition to coding, I also have experience in video editing with DaVinci Resolve.</pre>
 
-**Projects I'm Building on**
+**Projects I'm currently working on**
 <br>
 - <a href="https://github.com/Moritz344/GruvAnime" target="_blank">gruvanime </a> - anime and manga discovery site
 - <a href="https://github.com/Moritz344/bob-the-fisherman" target="_blank"> bob-the-fisherman</a> - gui and cli tool for a minecraft bot that automates fishing
