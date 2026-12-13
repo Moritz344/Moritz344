@@ -8,13 +8,10 @@
 
 **Projects I'm Building on**
 <br>
-- <a href="https://github.com/Moritz344/lurker" target="_blank">lurker</a> - chat client for twitch supporting BetterTTV,7tv Emotes and Twitch Emotes and more
 - <a href="https://github.com/Moritz344/GruvAnime" target="_blank">gruvanime </a> - anime and manga discovery site
 - <a href="https://github.com/Moritz344/bob-the-fisherman" target="_blank"> bob-the-fisherman</a> - gui and cli tool for a minecraft bot that automates fishing
 - <a href="https://github.com/Moritz344/wallview" target="_blank"> wallview </a> - view your local wallpapers,browse and download wallhaven wallpapers
-- <a href="https://github.com/Moritz344/Raid-Log" target="_blank"> raid-log </a> - website to get information about quests,items,arcs and traders from the game Arc Raiders
 - <a href="https://github.com/Moritz344/Portfolio" target="_blank"> portfolio </a> - my portfolio website in german
-- <a href="https://github.com/Moritz344/dotfiles"> dotfiles</a> - my linux dotfiles
 
 <br>
 
